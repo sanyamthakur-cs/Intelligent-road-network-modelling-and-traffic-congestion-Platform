@@ -1,0 +1,1 @@
+AI analysis unavailable: the Groq request failed. Check the API key and re-run this cell.
